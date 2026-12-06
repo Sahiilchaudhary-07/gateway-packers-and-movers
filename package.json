@@ -1,0 +1,9 @@
+{
+  "name": "gateway-packers-and-movers",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Official static website for Gateway Packers & Movers, Puzhal, Chennai.",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

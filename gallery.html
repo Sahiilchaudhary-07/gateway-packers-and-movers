@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gallery | Gateway Packers &amp; Movers</title>
+    <link rel="icon" type="image/png" href="./images/logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body data-page="gallery">
+    <div id="site-header-mount"></div>
+
+    <main>
+      <section class="page-banner">
+        <div class="page-banner-bg">
+          <svg viewBox="0 0 1200 320" preserveAspectRatio="xMidYMid slice" width="100%" height="100%">
+            <rect width="1200" height="320" fill="#475569" />
+            <polygon points="180,220 960,185 1040,320 120,320" fill="#b4895b" />
+          </svg>
+        </div>
+        <div class="page-banner-overlay"></div>
+        <div class="page-banner-content">
+          <h1 class="page-banner-title">GALLERY</h1>
+          <div class="page-breadcrumb">
+            <a href="index.html">HOME</a>
+            <span>&raquo;</span>
+            <span>GALLERY</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt">
+        <div class="container">
+          <span class="section-kicker">OUR WORK IN ACTION</span>
+          <h2 class="section-heading">Packing, Fleet &amp; Warehouse Showcase</h2>
+
+          <div class="gallery-grid">
+            <div
+              class="gallery-card js-gallery-card"
+              data-category="Domestic Relocation"
+              data-title="Closed Container Fleet"
+              data-caption="Weatherproof GPS-enabled container trucks stationed at our Puzhal, Chennai hub."
+            >
+              <div class="gallery-visual">
+                <svg viewBox="0 0 400 220" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+                  <rect width="400" height="220" fill="#dbeafe" />
+                  <g transform="translate(55, 52)">
+                    <rect x="0" y="25" width="175" height="92" rx="8" fill="#ffffff" stroke="#0084ff" stroke-width="4" />
+                    <rect x="12" y="38" width="150" height="16" rx="3" fill="#0084ff" />
+                    <path d="M175 48 L225 48 L248 82 L248 117 L175 117 Z" fill="#0084ff" />
+                    <circle cx="55" cy="122" r="18" fill="#1e293b" />
+                    <circle cx="212" cy="122" r="18" fill="#1e293b" />
+                  </g>
+                </svg>
+              </div>
+              <div class="gallery-info">
+                <div class="gallery-tag">Domestic Relocation</div>
+                <h3>Closed Container Fleet</h3>
+                <p style="font-size:13.5px;color:#5b6577;margin:0;">Weatherproof GPS-enabled container trucks in Chennai.</p>
+              </div>
+            </div>
+
+            <div
+              class="gallery-card js-gallery-card"
+              data-category="Office Shifting"
+              data-title="IT &amp; Corporate Moves"
+              data-caption="Anti-static bubble wrapping for monitors, servers, and modular workstations."
+            >
+              <div class="gallery-visual">
+                <svg viewBox="0 0 400 220" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+                  <rect width="400" height="220" fill="#fee2e2" />
+                  <g transform="translate(65, 42)">
+                    <rect x="15" y="18" width="160" height="104" rx="8" fill="#ffffff" stroke="#e50000" stroke-width="4" />
+                    <rect x="35" y="34" width="120" height="58" rx="4" fill="#eff6ff" stroke="#1e293b" stroke-width="3" />
+                    <rect x="195" y="45" width="70" height="80" rx="6" fill="#d97706" />
+                  </g>
+                </svg>
+              </div>
+              <div class="gallery-info">
+                <div class="gallery-tag">Office Shifting</div>
+                <h3>IT &amp; Corporate Moves</h3>
+                <p style="font-size:13.5px;color:#5b6577;margin:0;">Anti-static packing for workstations &amp; servers.</p>
+              </div>
+            </div>
+
+            <div
+              class="gallery-card js-gallery-card"
+              data-category="Vehicle Transport"
+              data-title="Enclosed Car &amp; Bike Carrier"
+              data-caption="Hydraulic ramp and wheel-chocked enclosed carrier ensuring scratch-free transit."
+            >
+              <div class="gallery-visual">
+                <svg viewBox="0 0 400 220" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+                  <rect width="400" height="220" fill="#cffafe" />
+                  <g transform="translate(45, 58)">
+                    <rect x="0" y="78" width="310" height="16" rx="4" fill="#1e293b" />
+                    <rect x="18" y="12" width="220" height="66" rx="8" fill="#ffffff" stroke="#0891b2" stroke-width="4" />
+                    <path d="M55 58 L75 34 L152 34 L178 58 L195 58 L195 72 L45 72 L45 58 Z" fill="#0891b2" />
+                  </g>
+                </svg>
+              </div>
+              <div class="gallery-info">
+                <div class="gallery-tag">Vehicle Transport</div>
+                <h3>Enclosed Car &amp; Bike Carrier</h3>
+                <p style="font-size:13.5px;color:#5b6577;margin:0;">Wheel-chocked enclosed carriers for cars and bikes.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div id="galleryModal" class="lightbox-modal">
+        <div class="lightbox-content">
+          <div style="display:flex;align-items:center;justify-content:space-between;padding:14px 20px;border-bottom:1px solid #e5e7eb;">
+            <div>
+              <div id="modalCategory" class="gallery-tag"></div>
+              <h3 id="modalTitle" style="margin:0;font-size:18px;"></h3>
+            </div>
+            <button type="button" id="modalCloseBtn" class="drawer-close-btn" aria-label="Close">X</button>
+          </div>
+          <div id="modalVisual" style="height:280px;"></div>
+          <div id="modalCaption" style="padding:16px 20px;color:#4b5563;font-size:14.5px;"></div>
+        </div>
+      </div>
+    </main>
+
+    <div id="floating-actions-mount"></div>
+    <div id="site-footer-mount"></div>
+    <script src="./js/site.js"></script>
+  </body>
+</html>
